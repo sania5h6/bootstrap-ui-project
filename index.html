@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Internship Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body { scroll-behavior: smooth; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('img/hero.jpg') no-repeat center center/cover;
+      color: white;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero h1 { font-size: 3.5rem; font-weight: 700; }
+    .hero p { font-size: 1.3rem; margin-top: 10px; }
+    .btn-cta { background: #0d6efd; color: white; padding: 12px 30px; border-radius: 30px; font-size: 1.1rem; }
+    .btn-cta:hover { background: #0b5ed7; }
+
+    /* Features Section */
+    .icon-circle {
+      width: 80px; height: 80px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin: auto;
+      font-size: 2rem;
+      color: white;
+    }
+    .card { border: none; border-radius: 12px; transition: 0.3s; }
+    .card:hover { transform: translateY(-8px); }
+
+    /* CTA Section */
+    .cta {
+      background: linear-gradient(135deg, #0d6efd, #6610f2);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      border-radius: 12px;
+    }
+
+    /* Footer */
+    footer { background: #212529; color: #bbb; }
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-bootstrap-fill"></i> MyInternUI</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Design with Bootstrap 5</h1>
+      <p>Create modern, responsive and elegant web pages</p>
+      <a href="about.html" class="btn btn-cta mt-3 shadow">Explore More</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <div class="container my-5">
+    <h2 class="text-center fw-bold mb-4">Our Features</h2>
+    <div class="row text-center g-4">
+      <div class="col-md-4 d-flex">
+        <div class="card shadow flex-fill p-4">
+          <div class="icon-circle bg-primary"><i class="bi bi-lightning-charge"></i></div>
+          <h4 class="mt-3">Fast</h4>
+          <p>Optimized lightweight pages with smooth performance.</p>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex">
+        <div class="card shadow flex-fill p-4">
+          <div class="icon-circle bg-success"><i class="bi bi-phone"></i></div>
+          <h4 class="mt-3">Responsive</h4>
+          <p>Looks great on desktops, tablets, and smartphones.</p>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex">
+        <div class="card shadow flex-fill p-4">
+          <div class="icon-circle bg-danger"><i class="bi bi-palette"></i></div>
+          <h4 class="mt-3">Creative</h4>
+          <p>Modern UI layouts with intuitive design elements.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Call To Action -->
+  <div class="container my-5">
+    <div class="cta shadow">
+      <h2>Ready to Build Your Next Project?</h2>
+      <p>Start using Bootstrap 5 today and create beautiful websites effortlessly.</p>
+      <a href="contact.html" class="btn btn-light btn-lg mt-3">Get in Touch</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center py-4">
+    <p>&copy; 2025 MyInternUI | Designed with ❤️ for Internship Task</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
